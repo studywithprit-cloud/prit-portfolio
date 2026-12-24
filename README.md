@@ -2,7 +2,7 @@
 
 [Visit the portfolio](https://kozmik-lojik-github-io.vercel.app/) · [Play Midnight Delivery](https://kozmik-lojik-github-io.vercel.app/#arcade)
 
-A snowy anime forest, a filterable archive of 14 projects and a small pathfinding game. The site runs without a frontend framework or external assets.
+A monochrome winter landscape, a filterable archive of 14 projects and a small pathfinding game. The site runs without a frontend framework or external assets.
 
 **HTML · CSS · JavaScript**
 

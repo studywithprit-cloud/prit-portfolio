@@ -111,7 +111,7 @@ function draw() {
   const route = hint ? path(player) : [];
   board.replaceChildren(...Array.from(map,(cell,i)=>{
     const tile = document.createElement('i');
-    tile.className = i===player ? 'me' : i===end ? 'goal' : cell==='#' ? 'wall' : route.includes(i) ? 'trail' : '';
+    tile.className = i===player ? (player===end ? 'me arrived' : 'me') : i===end ? 'goal' : cell==='#' ? 'wall' : route.includes(i) ? 'trail' : '';
     return tile;
   }));
   const result = player===end ? (moves===best ? 'Perfect delivery!' : 'Delivered!') : 'Map '+(level+1);
@@ -153,7 +153,7 @@ if (board) {
   pause.onclick=()=>{
     const paused=document.querySelector('.scene').classList.toggle('paused');
     pause.textContent=paused?'▶':'Ⅱ';
-    pause.setAttribute('aria-label',paused?'Resume animation':'Pause animation');
+    pause.setAttribute('aria-label',paused?'Resume snowfall':'Pause snowfall');
   };
 }
 const filters = document.querySelectorAll('[data-filter]');

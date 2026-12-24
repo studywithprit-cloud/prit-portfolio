@@ -2,7 +2,7 @@
 
 [Visit the portfolio](https://kozmik-lojik-github-io.vercel.app/) · [Play Midnight Delivery](https://kozmik-lojik-github-io.vercel.app/#arcade)
 
-A moonlit pixel city, a filterable archive of 14 projects and a small pathfinding game. The site runs without a frontend framework or external assets.
+A snowy anime forest, a filterable archive of 14 projects and a small pathfinding game. The site runs without a frontend framework or external assets.
 
 **HTML · CSS · JavaScript**
 
@@ -12,7 +12,7 @@ A moonlit pixel city, a filterable archive of 14 projects and a small pathfindin
 
 ## Midnight Delivery
 
-Move the heart to the rooftop flag with the arrow keys, a swipe, or the on-screen controls. A breadth-first search computes the shortest route from the current tile. The three maps take 24, 20 and 28 moves to solve optimally.
+Move the heart to the cabin through the snowy pines with the arrow keys, a swipe, or the on-screen controls. A breadth-first search computes the shortest route from the current tile. The three maps take 24, 20 and 28 moves to solve optimally.
 
 ## Run locally
 
